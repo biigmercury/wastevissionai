@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f7f6f1;
+  --card: #ffffff;
+  --primary: #e8c840;
+  --secondary: #7dc142;
+  --ink: #1a1a1a;
+  --muted: #8a8a8a;
+  --danger: #e05c2a;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--ink);
+  font-feature-settings: "ss01";
+}
+
+/* Phone shell on desktop */
+.phone-shell {
+  max-width: 430px;
+  margin-inline: auto;
+  min-height: 100dvh;
+  background: var(--background);
+  position: relative;
+}
+
+.page {
+  animation: pageFade 0.4s ease-out;
+  padding-bottom: 96px; /* room for bottom nav */
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hide scrollbars for filter chip rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
